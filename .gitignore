@@ -1,0 +1,14 @@
+
+# Large datasets, archives, out-of-fold arrays, and Python cache
+data/
+*.zip
+results/oof/
+__pycache__/
+*.py[cod]
+
+# Large datasets, archives, out-of-fold arrays, and Python cache
+data/
+*.zip
+results/oof/
+__pycache__/
+*.py[cod]
