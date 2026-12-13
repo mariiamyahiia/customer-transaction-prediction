@@ -1,0 +1,6 @@
+- Best course model: NBB-01 (Naive Bayes, binned (Laplace)), CV AUC 0.8903 +/- 0.0027
+- Best LightGBM: LGB-03 (Tier B), CV AUC 0.8977 +/- 0.0027
+- FINAL-01: CV AUC 0.8988; public LB 0.89873
+- Tier B ablation (LGB-03 minus LGB-01): per fold [0.00081, 0.00011, 0.00249, 0.00116, 0.0006], mean +0.00103
+- Tier C ablation: 'LGB-C1'
+- Number of logged runs: 21

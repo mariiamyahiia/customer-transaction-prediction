@@ -1,0 +1,19 @@
+\begin{table}[t]
+\caption{Cross-validated and public leaderboard AUC (mean $\pm$ std over 5 folds).}
+\label{tab:results}
+\centering\small
+\begin{tabular}{|l|l|c|c|c|}
+\hline
+Run & Model & Tier & CV AUC & Public LB \\ \hline
+GNB-01 & Gaussian NB & A & 0.8884 $\pm$ 0.0036 & -- \\ \hline
+GNB-02 & Gaussian NB & A & 0.8758 $\pm$ 0.0045 & -- \\ \hline
+GNB-03 & Gaussian NB & A & 0.8560 $\pm$ 0.0038 & -- \\ \hline
+ADA-01 & AdaBoost (stumps) & A & 0.7859 $\pm$ 0.0046 & -- \\ \hline
+ADA-02 & AdaBoost (depth 2) & A & 0.8399 $\pm$ 0.0034 & -- \\ \hline
+ADA-03 & AdaBoost (stumps, top-100) & A & 0.7859 $\pm$ 0.0046 & -- \\ \hline
+LGB-01 & LightGBM & A & 0.8967 $\pm$ 0.0035 & -- \\ \hline
+LGB-02 & LightGBM & A & 0.8948 $\pm$ 0.0029 & -- \\ \hline
+LGB-03 & LightGBM & B & 0.8977 $\pm$ 0.0027 & -- \\ \hline
+FINAL-01 & Final: LGB-03 + blend GNB-01 (weight 0.25) & B & 0.8988 $\pm$ 0.0029 & 0.8987 \\ \hline
+\end{tabular}
+\end{table}
