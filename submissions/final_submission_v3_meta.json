@@ -1,0 +1,39 @@
+{
+  "file": "final_submission_v3.csv",
+  "md5": "82f77e2c491e251a3e48b61dea28275c",
+  "config": {
+    "run_id": "LGB-11",
+    "decimals": null,
+    "aug": null,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "partners": {
+      "GNB-01": 0.05,
+      "NBU-01": 0.05,
+      "SHR-01": 0.4
+    }
+  },
+  "params": {
+    "objective": "binary",
+    "metric": "auc",
+    "learning_rate": 0.1,
+    "min_child_samples": 100,
+    "feature_fraction": 0.3,
+    "bagging_fraction": 0.8,
+    "bagging_freq": 1,
+    "lambda_l2": 1.0,
+    "verbose": -1,
+    "deterministic": true,
+    "force_row_wise": true,
+    "num_leaves": 2,
+    "num_threads": 2
+  },
+  "boosting_rounds": 4867,
+  "python": "3.12.15",
+  "lightgbm": "4.7.0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2"
+}
